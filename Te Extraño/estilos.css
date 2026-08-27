@@ -1,0 +1,187 @@
+:root {
+    --M-rosa-base: #ea8ea6;
+    --M-rosa-cristal: rgba(255, 240, 245, 0.85);
+    --M-rosa-fuerte: #ff69b4;
+    --M-rosa-oscuro: #d81b60;
+    --M-texto: #4a4a4a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.M-fondo {
+    min-height: 100vh;
+    background-color: var(--M-rosa-base);
+    background-image: url('kitty.jpg');
+    background-repeat: repeat;
+    background-size: 250px;
+    background-position: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+.M-principal {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* --- Tarjeta Flotante Tipo Cristal Rosa --- */
+.M-tarjeta {
+    background: var(--M-rosa-cristal);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 35px 25px;
+    border-radius: 30px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18);
+    border: 3px solid #ffffff;
+    text-align: center;
+    max-width: 420px;
+    width: 100%;
+    position: relative;
+    z-index: 10;
+}
+
+.M-encabezado {
+    margin-bottom: 20px;
+}
+
+.M-icono-kitty {
+    font-size: 2rem;
+}
+
+.M-titulo {
+    color: var(--M-rosa-oscuro);
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+/* Mensaje Box */
+.M-mensaje-box {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px dashed var(--M-rosa-fuerte);
+    margin-bottom: 20px;
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.M-mensaje-texto {
+    color: var(--M-texto);
+    font-size: 1rem;
+    line-height: 1.4;
+    font-style: italic;
+    transition: opacity 0.3s ease;
+}
+
+/* Reproductor de Música */
+.M-reproductor {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(255, 105, 180, 0.2);
+}
+
+.M-reproductor-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+}
+
+.M-nota-icon {
+    font-size: 1.3rem;
+}
+
+.M-cancion-titulo {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: var(--M-texto);
+}
+
+.M-cancion-sub {
+    font-size: 0.75rem;
+    color: #888;
+}
+
+.M-btn-play {
+    background: var(--M-rosa-fuerte);
+    color: white;
+    border: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+.M-btn-play:hover {
+    transform: scale(1.1);
+}
+
+/* Botones de Acción */
+.M-acciones {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.M-boton {
+    border: none;
+    padding: 12px 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    flex: 1;
+}
+
+.M-btn-frase {
+    background-color: white;
+    color: var(--M-rosa-oscuro);
+    border: 2px solid var(--M-rosa-fuerte);
+}
+
+.M-btn-sorpresa {
+    background-color: var(--M-rosa-fuerte);
+    color: white;
+    box-shadow: 0 4px 12px rgba(255, 105, 180, 0.4);
+}
+
+.M-boton:hover {
+    transform: translateY(-2px);
+}
+
+/* --- Animación de Lluvia (Pétalos/Corazones) --- */
+.M-gota {
+    position: fixed;
+    top: -30px;
+    font-size: 1.5rem;
+    user-select: none;
+    pointer-events: none;
+    z-index: 100;
+    animation: M_caer linear forwards;
+}
+
+@keyframes M_caer {
+    to {
+        transform: translateY(105vh) rotate(360deg);
+    }
+}
