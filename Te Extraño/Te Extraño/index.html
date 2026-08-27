@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARIEL</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="M-fondo">
+
+    <!-- Contenedor para la lluvia de pétalos/corazones -->
+    <div id="M-contenedor-lluvia"></div>
+
+    <main class="M-principal">
+        <!-- Tarjeta Flotante Cristal Rosa -->
+        <div class="M-tarjeta">
+            
+            <header class="M-encabezado">
+                <span class="M-icono-kitty">🎀</span>
+                <h1 class="M-titulo">Un Rincón Especial</h1>
+            </header>
+
+            <!-- Mensaje interactivo -->
+            <div class="M-mensaje-box">
+                <p id="M-mensaje-texto" class="M-mensaje-texto">
+                    "Hay personas que hacen el mundo un poquito más lindo solo con existir."
+                </p>
+            </div>
+
+            <!-- Reproductor MP3 local -->
+            <div class="M-reproductor">
+                <div class="M-reproductor-info">
+                    <span class="M-nota-icon">🎵</span>
+                    <div>
+                        <p class="M-cancion-titulo">Doma - Jósean Log</p>
+                        <p class="M-cancion-sub">Especial para Mariel 💖</p>
+                    </div>
+                </div>
+                <!-- Botón que activa/pausa el MP3 al hacer clic -->
+                <button class="M-btn-play" onclick="M_toggleMusica()">
+                    <span id="M-play-icon">▶</span>
+                </button>
+                
+                <!-- Archivo de audio MP3 -->
+                <audio id="M-audio" loop preload="auto" src="ladoma.mp3"></audio>
+            </div>
+
+            <!-- Botones de Acción -->
+            <div class="M-acciones">
+                <button class="M-boton M-btn-frase" onclick="M_cambiarFrase()">
+                    Siguiente Frase ✨
+                </button>
+                <button class="M-boton M-btn-sorpresa" onclick="M_lanzarLluvia()">
+                    ¡Sorpresa! 💖
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
